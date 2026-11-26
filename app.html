@@ -1068,7 +1068,8 @@ if (details) {
         ${currentBusiness.address1 || ""}<br>
         ${currentBusiness.address2 || ""}<br>
         ${currentBusiness.phone || ""}<br>
-        ${currentBusiness.email || ""}
+        ${currentBusiness.email || ""}<br>
+        ${currentBusiness.gst || ""}
     `;
 }
 document.getElementById("companyName").textContent =
@@ -1078,7 +1079,8 @@ document.getElementById("companyDetails").innerHTML = `
     ${currentBusiness.address1 || ""}<br>
     ${currentBusiness.address2 || ""}<br>
     ${currentBusiness.phone || ""}<br>
-    ${currentBusiness.email || ""}
+    ${currentBusiness.email || ""}<br>
+    ${currentBusiness.gst || ""}
 `;
 await startNewQuotation();
 showAppAfterAuth();
